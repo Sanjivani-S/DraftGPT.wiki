@@ -1,7 +1,7 @@
 <h1 align="center">Using Slack</h1>
 
 <br>
-Using slack for DraftGPT needs these things, "Bot User OAuth Token" from you slack app, and that app needs access to the slack-server you're using. You'll find this inside your app in slack in the "OAth & Permissions" section in the left-hand menu. There you fill find it 
+Using slack for DraftGPT needs these things, "Bot User OAuth Token" from you slack app, and that app needs access to the slack-server you're using. You'll find this inside your app in slack in the "OAth & Permissions" section in the left-hand menu. There you'll fill find it 
 
 ![slack-token](https://i.imgur.com/4Wb5RTM.png)
 

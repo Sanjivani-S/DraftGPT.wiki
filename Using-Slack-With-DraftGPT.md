@@ -8,7 +8,7 @@ Using slack for DraftGPT needs these things, "Bot User OAuth Token" from you sla
 
 After that you'll need a link to your message.
 
-If you want to use the slack-message input feature the easiest way is to watch the quick video.
+If you want to use the slack-message input feature the easiest way is to watch the quick video. Image bellow is a clickable link.
 
 <br>
 
